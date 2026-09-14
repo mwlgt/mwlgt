@@ -19,13 +19,6 @@ Through my experience, I have developed a passion for all things leading to auto
   <img src="https://img.shields.io/badge/PLC-4D4D4D?logo=rockwellautomation&style=for-the-badge" alt="Allen-Bradley PLCs" />
 </p>
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mwlgt&show_icons=true&theme=tokyonight" alt="mwlgt's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mwlgt&layout=compact&theme=tokyonight" alt="mwlgt's Top Languages" />
-</p>
-
 ---
 
 📫You can reach me at [mauricio@mcaballero.com](mailto:mauricio@mcaballero.com).
