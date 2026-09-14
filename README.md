@@ -12,7 +12,7 @@ Through my experience, I have developed a passion for all things leading to auto
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/CMake-22314E?Style=for-the-badge&logo=cmake&logoColor=green" alt="CMake">
+  <img src="https://img.shields.io/badge/CMake-22314E?style=for-the-badge&logo=cmake&logoColor=green" alt="CMake">
   <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Win32-0078D6?style=for-the-badge&logo=c&logoColor=white" alt="Win32" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
